@@ -19,7 +19,7 @@ an HTML table page, and a PHP page that returns the XML to the browser.
 
 ## Stack after modernization
 
-- PHP 8.2 (installed at `D:\PHP\8.2.11`), SimpleXML/DOM — no database
+- PHP 8.2, SimpleXML/DOM — no database
 - Bootstrap 5.3.3 (CDN) for the final-assignment table page
 
 ## Run
